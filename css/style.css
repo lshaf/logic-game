@@ -454,3 +454,77 @@ kbd {
 .big-stars { display: flex; justify-content: center; gap: 10px; margin: 6px 0 2px; font-size: 0; }
 .big-stars span { display: inline-block; text-shadow: none; }
 .big-stars span.on .star-icon { filter: drop-shadow(0 0 6px rgba(255, 210, 60, 0.75)); }
+
+/* compact HUD for phones held sideways (short landscape screens) */
+@media (max-height: 520px) {
+  .mc-btn { height: 38px; font-size: 15px; padding: 0 10px; box-shadow: inset 2px 2px 0 var(--stone-hi), inset -2px -3px 0 var(--stone-lo); border-width: 2px; }
+  .mc-btn.icon, .device-touch .controls .mc-btn.big.icon, .mc-btn.big.icon { width: 38px; }
+  .mc-btn .ico { width: 18px; height: 18px; }
+  .mc-btn.big, .device-touch .controls .mc-btn.big { height: 38px; font-size: 15px; }
+  #btn-run { min-width: 86px; }
+
+  .goal-card { top: 6px; left: 6px; max-width: 210px; padding: 5px 8px 6px; border-width: 2px; box-shadow: inset 2px 2px 0 var(--hi), inset -2px -2px 0 var(--lo); }
+  .goal-head { gap: 6px; }
+  .goal-item { font-size: 18px; }
+  .goal-title small { font-size: 10px; }
+  .goal-title b, .device-touch .goal-title b { font-size: 14px; }
+  .goal-text, .device-touch .goal-text { font-size: 11px; margin: 2px 0 4px; }
+  #level-stars .star-icon { width: 16px; height: 16px; }
+  #btn-story { height: 26px; font-size: 12px; padding: 0 8px; }
+
+  .top-btns { top: 6px; right: 6px; gap: 4px; }
+  .device-touch .controls, .controls { top: 6px; bottom: auto; left: 50%; right: auto; transform: translateX(-50%); gap: 4px; }
+
+  .program, .device-touch .program { top: 50px; right: 6px; bottom: auto; padding: 4px 6px; max-width: 46vw; border-width: 2px; }
+  .pslot { width: 22px; height: 22px; box-shadow: inset 1px 1px 0 #373737, inset -1px -1px 0 #ffffff; }
+  .pslot .code-icon { width: 16px; height: 16px; }
+  .pslot .n { font-size: 8px; }
+  .prow { gap: 2px; }
+  .prow + .prow { margin-top: 3px; }
+  .prow-label { font-size: 9px; width: 50px; }
+  .pcount { font-size: 10px; margin-top: 3px; gap: 8px; }
+
+  .hotbar, .device-touch .hotbar { bottom: 6px; padding: 2px; border-width: 2px; }
+  .hslot, .device-touch .hslot { width: 44px; height: 44px; }
+  .hslot .code-icon { width: 30px; height: 30px; }
+  .item-name, .device-touch .item-name { bottom: 58px; font-size: 15px; }
+  .prompt, .device-touch .prompt { bottom: 82px; font-size: 13px; padding: 3px 8px 3px 4px; border-width: 2px; }
+
+  .joy { left: 12px; bottom: 12px; width: 108px; height: 108px; }
+  .joy-knob { width: 46px; height: 46px; margin: -23px 0 0 -23px; }
+  .touch-btns { right: 10px; bottom: 10px; gap: 8px; }
+  .tbtn { width: 58px; height: 58px; font-size: 11px; }
+  .tbtn .ico { width: 22px; height: 22px; }
+  .tbtn.act { width: 74px; height: 74px; font-size: 13px; }
+  .device-touch .hotbar { left: calc(50% - 40px); }
+
+  .toast { top: 28%; font-size: 15px; padding: 6px 12px; }
+  .bubble { font-size: 18px; }
+  .name-tag { font-size: 12px; }
+
+  .overlay { align-items: center; }
+  .modal-card { padding: 10px 14px; max-height: calc(100dvh - 12px); width: min(560px, calc(100% - 16px)); }
+  .panel-head h2 { font-size: 20px; }
+  .story-item { font-size: 40px; }
+  .story-chapter { font-size: 12px; margin-top: 2px; }
+  .story-card h2, .win-card h2 { font-size: 22px; margin-bottom: 4px; }
+  .story-text { font-size: 15px; margin-bottom: 10px; line-height: 1.35; }
+  .win-story { font-size: 14px; }
+  .big-stars .star-icon { width: 52px; height: 52px; }
+  .checklist { font-size: 13px; margin: 4px auto; }
+  .win-tip { font-size: 13px; margin: 2px 0 8px; }
+  .how { font-size: 14px; margin: 6px 0; }
+  .keys { font-size: 13px; gap: 4px 10px; }
+  .level-grid { grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; margin-top: 8px; }
+  .level-btn .num { font-size: 20px; min-height: 20px; }
+  .level-btn .name { font-size: 11px; }
+  .level-btn .s .star-icon { width: 18px; height: 18px; }
+  .style-panel { width: min(300px, 70%); padding: 8px 12px 16px; }
+  .swatch { width: 36px; height: 36px; }
+}
+@media (max-height: 520px) and (max-width: 780px) {
+  .hslot, .device-touch .hslot { width: 40px; height: 40px; }
+  .hslot .code-icon { width: 26px; height: 26px; }
+  .device-touch .hotbar { left: calc(50% - 24px); }
+  .goal-card { max-width: 190px; }
+}
